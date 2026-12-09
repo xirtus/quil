@@ -1,0 +1,11 @@
+[package]
+name = "quil-engine-pub"
+version = "0.1.0"
+edition = "2021"
+license = "GPL-3.0-only"
+description = "Book, Magazine, and Markdown Publication engine for Quil Lite and Quil Deluxe"
+
+[dependencies]
+quil-engine-api = { path = "../quil-engine-api" }
+sex-ebook = { path = "../sex-ebook" }
+sex-font = { path = "../sex-font" }

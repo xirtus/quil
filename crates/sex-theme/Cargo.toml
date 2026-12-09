@@ -1,0 +1,16 @@
+[package]
+name = "sex-theme"
+version = "0.1.0"
+edition = "2021"
+license = "GPL-3.0-only"
+description = "SexOS theme tokens: the one source of colours and sizes for Weft and every other program"
+
+[features]
+font = ["dep:sex-font"]
+# Desktop app chrome (noir_chrome): text, icons, tabs, menus. Needs an allocator.
+chrome = ["font", "dep:sex-icons"]
+
+[dependencies]
+libm = "0.2"
+sex-font = { path = "../sex-font", optional = true }
+sex-icons = { path = "../sex-icons", optional = true }

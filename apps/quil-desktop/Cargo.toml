@@ -1,0 +1,34 @@
+[package]
+name = "quil-desktop"
+version = "0.1.0"
+edition = "2021"
+license = "GPL-3.0-only"
+description = "Quil cross-platform text, code, and document workstation for macOS, Linux, and Windows"
+
+[[bin]]
+name = "quil"
+path = "src/main.rs"
+
+[dependencies]
+quil-core = { path = "../../crates/quil-core" }
+quil-ui = { path = "../../crates/quil-ui" }
+quil-engine-api = { path = "../../crates/quil-engine-api" }
+winit = "0.30"
+softbuffer = "0.4"
+arboard = "3"
+rfd = "0.15"
+
+quil-engine-pub = { path = "../../crates/quil-engine-pub", optional = true }
+quil-engine-pdf = { path = "../../crates/quil-engine-pdf", optional = true }
+quil-engine-doc = { path = "../../crates/quil-engine-doc", optional = true }
+quil-engine-sheet = { path = "../../crates/quil-engine-sheet", optional = true }
+quil-engine-deck = { path = "../../crates/quil-engine-deck", optional = true }
+
+[features]
+default = ["pub"]
+pub = ["dep:quil-engine-pub"]
+pdf = ["dep:quil-engine-pdf"]
+doc = ["dep:quil-engine-doc"]
+sheet = ["dep:quil-engine-sheet"]
+deck = ["dep:quil-engine-deck"]
+deluxe = ["pub", "pdf", "doc", "sheet", "deck"]

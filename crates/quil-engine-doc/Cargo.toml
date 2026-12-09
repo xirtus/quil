@@ -1,0 +1,12 @@
+[package]
+name = "quil-engine-doc"
+version = "0.1.0"
+edition = "2021"
+license = "GPL-3.0-only"
+description = "Quil Deluxe Word Processor engine powered by WordCraft (.docx, .odt, .rtf)"
+
+[dependencies]
+quil-engine-api = { path = "../quil-engine-api" }
+sex-font = { path = "../sex-font" }
+wordcraft-engine = { git = "https://github.com/storytold/wordcraft", rev = "a4b898f820eb28626865292fd037a155e4a07aef" }
+serde_json = "1"

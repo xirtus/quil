@@ -1,0 +1,12 @@
+[package]
+name = "quil-engine-deck"
+version = "0.1.0"
+edition = "2021"
+license = "GPL-3.0-only"
+description = "Quil Deluxe Presentation engine powered by Burlesque (.pptx, .odp, .deck.md)"
+
+[dependencies]
+quil-engine-api = { path = "../quil-engine-api" }
+burlesque-core = { path = "../burlesque-core", features = ["std"] }
+sex-canvas = { path = "../sex-canvas" }
+sex-font = { path = "../sex-font" }

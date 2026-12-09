@@ -1,0 +1,13 @@
+[package]
+name = "quil-engine-sheet"
+version = "0.1.0"
+edition = "2021"
+license = "GPL-3.0-only"
+description = "Quil Deluxe Spreadsheet & Chart engine powered by GridCraft (.xlsx, .xls, .csv, .tsv)"
+
+[dependencies]
+quil-engine-api = { path = "../quil-engine-api" }
+sex-font = { path = "../sex-font" }
+gridcraft-engine = { git = "https://github.com/storytold/gridcraft", rev = "c0ee120ac2d9b59630f5abf1151dd9b471fe2926" }
+gridcraft-chart = { git = "https://github.com/storytold/gridcraft", rev = "c0ee120ac2d9b59630f5abf1151dd9b471fe2926" }
+serde_json = "1"

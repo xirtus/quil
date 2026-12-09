@@ -1,0 +1,12 @@
+[package]
+name = "quil-engine-pdf"
+version = "0.1.0"
+edition = "2021"
+license = "GPL-3.0-only"
+description = "Pluggable PDF viewer and annotator engine for Quil, powered by hayro and vellum-edit"
+
+[dependencies]
+quil-engine-api = { path = "../quil-engine-api" }
+hayro = "0.9.0"
+vellum-edit = { path = "../vellum-edit" }
+sex-font = { path = "../sex-font" }
